@@ -1,0 +1,755 @@
+{
+  "updated": "2026-12-08",
+  "about": "Cenário global do Near Radar. Revisto todas as semanas (e no dia de um choque) pela tarefa agendada. As probabilidades são inclinações, não certezas; os sinais a vigiar mexem nelas automaticamente com dados ao vivo.",
+  "headline": "Guerra EUA–Irão congelada com Hormuz minado: energia cara, BCE a subir juros, crédito a apertar. Base = estagflação ligeira; cauda = novo choque de Hormuz com recessão.",
+  "themes": [
+    {
+      "id": "energia",
+      "name": "Energia e Médio Oriente",
+      "status": "quente",
+      "effect": "negativo",
+      "text": "Guerra EUA–Irão desde 28 fev; Hormuz fechado em março, tréguas em abril, conflito retomado em julho. Bloqueio naval dos EUA e minas no estreito (tanques a arder no início de dezembro). Brent estabilizou entre 90 e 95 $ (91,4 $ a 4 dez), depois de picos acima de 120 $ em abril. As exportações do Golfo recuperam, mas com transporte mais caro.",
+      "sources": [
+        "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
+        "https://www.morningstar.com/news/dow-jones/202612045861/the-week-in-oil-crude-between-surplus-prospects-middle-east-attacks",
+        "https://www.everycrsreport.com/files/2026-08-07_R45281_f0a6d43cfd16b2461049a1c77774974a288dadbf.html"
+      ]
+    },
+    {
+      "id": "bancos",
+      "name": "Bancos centrais e dívida",
+      "status": "quente",
+      "effect": "negativo",
+      "text": "Inflação na zona euro a 4% em outubro (energia +20,8%). BCE com depósito a 2,50% e o mercado a dar mais de 90% a subida para 2,75% a 17 de dezembro, e outra para 3% na primavera de 2027. Lagarde sai; De Cos entra em fevereiro. Fed parada em 3,75%. Tensão orçamental e política em França.",
+      "sources": [
+        "https://www.dn.pt/economia/esperar-para-ver-vai-ser-a-grande-herana-de-lagarde-para-o-seu-sucessor-no-bce",
+        "https://global.morningstar.com/en-eu/economy/ecb-leaves-rates-unchanged-cites-energy-shock-inflation-driver-december-hike-moves-into-focus",
+        "https://dinheirovivo.dn.pt/economia/bce-prev-subida-dos-salrios-at-28-em-2027-e-admite-novos-aumentos-nos-juros"
+      ]
+    },
+    {
+      "id": "ia",
+      "name": "IA e tecnologia",
+      "status": "quente",
+      "effect": "negativo",
+      "text": "Correção forte nas tecnológicas em novembro (dúvidas sobre o retorno de centenas de milhares de milhões em centros de dados, financiamento circular). Risco: efeito riqueza negativo nos EUA e menos compradores de topo de gama; a favor: energia e cobre para centros de dados continuam a ser procurados.",
+      "sources": [
+        "https://fortune.com/2026/11/18/ai-bubble-financing-nvidia-coreweave-circular-deals-credit-mark-minevich/",
+        "https://www.dailymaverick.co.za/article/2026-11-10-day-of-reckoning-is-the-ai-bubble-finally-about-to-burst/"
+      ]
+    },
+    {
+      "id": "logistica",
+      "name": "Comércio e logística",
+      "status": "morno",
+      "effect": "positivo",
+      "text": "Os armadores estão a voltar ao Suez/Mar Vermelho; fretes ainda ~50% acima de há um ano, mas a frota nova e o regresso ao Suez apontam para fretes mais baixos em 2027. Novas tarifas dos EUA ('Excess Capacity') voltam a trazer incerteza nas rotas EUA.",
+      "sources": [
+        "https://www.freightwaves.com/?p=586363",
+        "https://www.chrobinson.com/en-us/resources/insights-and-advisories/north-america-freight-insights/dec-2026-freight-market-update/ocean/",
+        "https://www.seatrade-maritime.com/containers/container-fleet-correction-set-for-2028"
+      ]
+    },
+    {
+      "id": "ucrania",
+      "name": "Rússia–Ucrânia e defesa",
+      "status": "morno",
+      "effect": "neutro",
+      "text": "Sem cessar-fogo: negociações com os EUA sem avanço; Kyiv não espera tréguas antes da primavera de 2027. Gasto europeu em defesa puxa por aço, alumínio e cobre. Um cessar-fogo energético aliviaria o gás europeu.",
+      "sources": [
+        "https://kyivindependent.com/trumps-ukraine-russia-peace-gambit-begins-to-unravel-again/",
+        "https://www.dailysabah.com/world/europe/putin-holds-firm-on-ukraine-demands-offers-brief-cease-fire/amp"
+      ]
+    },
+    {
+      "id": "migracoes",
+      "name": "Migrações, vistos e compradores estrangeiros",
+      "status": "morno",
+      "effect": "misto",
+      "text": "IMT fixo de 7,5% para não residentes desde maio trava parte da procura de fora; brasileiros continuam a crescer (+27,5% em 2025). Dólar e libra definem o poder de compra de americanos e ingleses no Algarve.",
+      "sources": [
+        "https://www.deloitte.com/pt/pt/services/tax/blogs/tnf-06-2026.html"
+      ]
+    },
+    {
+      "id": "politica",
+      "name": "Política PT/UE e habitação",
+      "status": "morno",
+      "effect": "misto",
+      "text": "OE2027: garantia pública para jovens mantida e alargada à autoconstrução; suspensão das comissões de amortização antecipada no crédito variável até ao fim de 2027; IVA a 6% na construção com tetos. Mas o investimento público em habitação cai ~63,5% em 2027 com o fim do PRR.",
+      "sources": [
+        "https://www.comparaja.pt/credito-habitacao/noticias/garantia-publica-autoconstrucao-oe2027-novembro-2026",
+        "https://www.comparaja.pt/credito-habitacao/noticias/investimento-governo-habitacao-cai-2027-fim-prr",
+        "https://www.ativos.pt/blog/habitacao-o-que-muda-para-proprietarios-em-2027"
+      ]
+    },
+    {
+      "id": "eua",
+      "name": "EUA: petróleo e economia",
+      "status": "morno",
+      "effect": "misto",
+      "text": "Produção de crude dos EUA em máximo (14,09 milhões de barris/dia, seis semanas seguidas) e inventários a subir; emprego caiu em novembro. Analistas veem excedente de petróleo no 1.º trimestre de 2027 (Rystad) e Brent a 78 $ no fim de 2027 (Goldman); o reabastecimento da reserva estratégica pode somar 10–20 $ (BofA).",
+      "sources": [
+        "https://www.nationthailand.com/news/world/40074244",
+        "https://alpha-maven.com/news/managed-futures/fizzle-sticks-the-energy-report-12042026"
+      ]
+    },
+    {
+      "id": "china",
+      "name": "China e procura global",
+      "status": "frio",
+      "effect": "positivo",
+      "text": "Procura chinesa fraca e imobiliário chinês em correção: trava petróleo e metais, o que ajuda os custos de obra na Europa.",
+      "sources": [
+        "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.amp.html"
+      ]
+    },
+    {
+      "id": "clima",
+      "name": "Clima e seguros",
+      "status": "frio",
+      "effect": "negativo",
+      "text": "Risco lento: seca no Algarve (água para obras, piscinas e golfe), prémios de seguro a subir em zonas de cheia e incêndio. Pouco efeito a 12 meses; pesa a 5 anos na escolha de zonas.",
+      "sources": []
+    }
+  ],
+  "chains": [
+    {
+      "id": "energia-juros",
+      "title": "Hormuz → juros → fuga do crédito",
+      "nodes": [
+        {
+          "label": "Bloqueio dos EUA e minas em Hormuz",
+          "p": 100,
+          "status": "confirmado"
+        },
+        {
+          "label": "Brent 90–95 $ com prémio de risco",
+          "p": 90,
+          "status": "em curso"
+        },
+        {
+          "label": "Inflação na zona euro ~4%",
+          "p": 100,
+          "status": "confirmado"
+        },
+        {
+          "label": "BCE sobe para 2,75% a 17 dez",
+          "p": 90,
+          "status": "provável"
+        },
+        {
+          "label": "Euribor 12m entre 3,3% e 3,6%",
+          "p": 65,
+          "status": "provável"
+        },
+        {
+          "label": "Prestações mais altas e menos crédito aprovado",
+          "p": 60,
+          "status": "provável"
+        },
+        {
+          "label": "Época de cash: preços a crédito param, quem tem cash negoceia",
+          "p": 55,
+          "status": "possível"
+        }
+      ]
+    },
+    {
+      "id": "energia-materiais",
+      "title": "Energia → materiais → orçamentos",
+      "nodes": [
+        {
+          "label": "Energia no produtor +25–28% (UE e PT)",
+          "p": 100,
+          "status": "confirmado"
+        },
+        {
+          "label": "Cobre +32%, alumínio +18%, aço +10%, cabos +12%",
+          "p": 100,
+          "status": "confirmado"
+        },
+        {
+          "label": "Custo de construção em PT +7,1% a/a",
+          "p": 100,
+          "status": "confirmado"
+        },
+        {
+          "label": "Orçamentos de obra +5–7% nos próximos 12 meses",
+          "p": 65,
+          "status": "provável"
+        }
+      ]
+    },
+    {
+      "id": "ia-luxo",
+      "title": "Correção da IA → efeito riqueza → topo de gama",
+      "nodes": [
+        {
+          "label": "Correção nas tecnológicas (novembro)",
+          "p": 100,
+          "status": "confirmado"
+        },
+        {
+          "label": "Menos riqueza financeira nos EUA",
+          "p": 60,
+          "status": "em curso"
+        },
+        {
+          "label": "Menos compradores americanos de luxo",
+          "p": 35,
+          "status": "possível"
+        },
+        {
+          "label": "Mais desconto no topo de gama (Algarve, Lisboa, Comporta)",
+          "p": 30,
+          "status": "possível"
+        }
+      ]
+    },
+    {
+      "id": "suez",
+      "title": "Regresso ao Suez → fretes → materiais importados",
+      "nodes": [
+        {
+          "label": "Armadores voltam ao Suez",
+          "p": 75,
+          "status": "em curso"
+        },
+        {
+          "label": "Fretes descem em 2027 (excesso de navios)",
+          "p": 60,
+          "status": "provável"
+        },
+        {
+          "label": "Cerâmica, sanitários e painéis da Ásia mais baratos",
+          "p": 45,
+          "status": "possível"
+        }
+      ]
+    },
+    {
+      "id": "paz",
+      "title": "Acordo EUA–Irão → petróleo barato → regresso do crédito",
+      "nodes": [
+        {
+          "label": "Acordo EUA–Irão e Hormuz desminado",
+          "p": 18,
+          "status": "improvável"
+        },
+        {
+          "label": "Brent 65–75 $",
+          "p": 15,
+          "status": "improvável"
+        },
+        {
+          "label": "BCE pára e corta no 2.º semestre de 2027",
+          "p": 14,
+          "status": "improvável"
+        },
+        {
+          "label": "Crédito volta; preços +6–9%",
+          "p": 12,
+          "status": "improvável"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "base",
+      "name": "Estagflação ligeira — guerra congelada",
+      "p": 60,
+      "color": "#d4a017",
+      "story": "Hormuz continua perigoso mas o petróleo vai passando; Brent desce devagar para os 80 $. BCE sobe para 2,75–3% e depois pára. Crédito mais caro trava a procura interna; preços em PT abrandam de +16% para +5–8% nominais em 12 meses (a tendência costuma continuar um ano), e para +3–4% depois. Materiais metálicos e energia continuam a pressionar os orçamentos.",
+      "tiltPt": -2,
+      "regimeShift": 3,
+      "countryTilts": {
+        "ES": -1,
+        "DE": -2,
+        "IT": -2,
+        "FR": -2,
+        "GB": -1,
+        "NL": -1,
+        "BE": -1,
+        "JP": -1,
+        "NO": 1,
+        "CA": 1,
+        "CN": -1
+      },
+      "materials": {
+        "3m": {
+          "estrutura": 5,
+          "acabamentos": 6,
+          "instalacoes": 9,
+          "energia": 8
+        },
+        "12m": {
+          "estrutura": 4,
+          "acabamentos": 4,
+          "instalacoes": 6,
+          "energia": 4
+        }
+      },
+      "horizons": {
+        "3m": {
+          "brent": 88,
+          "euribor": 3.35,
+          "inflPt": 3.6,
+          "housePt": 12,
+          "materials": 7
+        },
+        "12m": {
+          "brent": 82,
+          "euribor": 3.2,
+          "inflPt": 3.0,
+          "housePt": 7,
+          "materials": 5
+        },
+        "24m": {
+          "brent": 78,
+          "euribor": 2.9,
+          "inflPt": 2.4,
+          "housePt": 4,
+          "materials": 3
+        },
+        "5y": {
+          "brent": 75,
+          "euribor": 2.6,
+          "inflPt": 2.2,
+          "housePt": 3,
+          "materials": 3
+        }
+      }
+    },
+    {
+      "id": "adverso",
+      "name": "Hormuz 2.0 — juros e recessão",
+      "p": 25,
+      "color": "#c0392b",
+      "story": "Novo fecho efetivo de Hormuz ou ataque a instalações do Golfo: Brent acima de 110 $. Inflação volta a 4,5%, BCE sobe até 3,25–3,5% e só corta quando a recessão chega (2028). Crédito seca, vendas caem, preços nominais param e descem 2–5% em 24 meses; materiais disparam e depois caem com a recessão. É a época de comprar com cash.",
+      "tiltPt": -9,
+      "regimeShift": 12,
+      "countryTilts": {
+        "ES": -6,
+        "DE": -6,
+        "IT": -6,
+        "FR": -6,
+        "GB": -5,
+        "US": -3,
+        "NL": -5,
+        "BE": -5,
+        "IE": -4,
+        "SE": -4,
+        "DK": -4,
+        "CH": -2,
+        "AU": -2,
+        "JP": -5,
+        "CN": -4,
+        "NO": 2,
+        "CA": 1
+      },
+      "materials": {
+        "3m": {
+          "estrutura": 9,
+          "acabamentos": 11,
+          "instalacoes": 15,
+          "energia": 25
+        },
+        "12m": {
+          "estrutura": 7,
+          "acabamentos": 8,
+          "instalacoes": 10,
+          "energia": 18
+        }
+      },
+      "horizons": {
+        "3m": {
+          "brent": 112,
+          "euribor": 3.7,
+          "inflPt": 4.5,
+          "housePt": 10,
+          "materials": 12
+        },
+        "12m": {
+          "brent": 100,
+          "euribor": 3.6,
+          "inflPt": 4.0,
+          "housePt": 1,
+          "materials": 9
+        },
+        "24m": {
+          "brent": 80,
+          "euribor": 2.7,
+          "inflPt": 2.5,
+          "housePt": -3,
+          "materials": 1
+        },
+        "5y": {
+          "brent": 75,
+          "euribor": 2.4,
+          "inflPt": 2.3,
+          "housePt": 1,
+          "materials": 3
+        }
+      }
+    },
+    {
+      "id": "favoravel",
+      "name": "Acordo EUA–Irão — petróleo barato",
+      "p": 15,
+      "color": "#27ae60",
+      "story": "Acordo e desminagem de Hormuz; com produção recorde nos EUA e excedente em 2027, o Brent cai para 65–70 $. Inflação desce para 2,2%, BCE faz a última subida e corta no 2.º semestre de 2027. O crédito volta e os preços retomam +6–9%; materiais estabilizam.",
+      "tiltPt": 5,
+      "regimeShift": -8,
+      "countryTilts": {
+        "ES": 3,
+        "DE": 3,
+        "IT": 3,
+        "FR": 3,
+        "GB": 2,
+        "US": 2,
+        "NL": 2,
+        "JP": 2,
+        "CN": 2,
+        "NO": -2,
+        "CA": -1
+      },
+      "materials": {
+        "3m": {
+          "estrutura": 3,
+          "acabamentos": 3,
+          "instalacoes": 5,
+          "energia": -3
+        },
+        "12m": {
+          "estrutura": 2,
+          "acabamentos": 2,
+          "instalacoes": 3,
+          "energia": -6
+        }
+      },
+      "horizons": {
+        "3m": {
+          "brent": 75,
+          "euribor": 3.1,
+          "inflPt": 3.0,
+          "housePt": 13,
+          "materials": 4
+        },
+        "12m": {
+          "brent": 68,
+          "euribor": 2.7,
+          "inflPt": 2.2,
+          "housePt": 10,
+          "materials": 2
+        },
+        "24m": {
+          "brent": 68,
+          "euribor": 2.5,
+          "inflPt": 2.0,
+          "housePt": 7,
+          "materials": 2
+        },
+        "5y": {
+          "brent": 70,
+          "euribor": 2.4,
+          "inflPt": 2.0,
+          "housePt": 4,
+          "materials": 2.5
+        }
+      }
+    }
+  ],
+  "thesis": {
+    "name": "A tua tese",
+    "summary": "Estagflação ligeira como caso base (60–65%), cauda de Hormuz, risco de recessão acima de 30%, juros de hoje a pesarem como os de 1980, e 'drill baby drill' a trazer petróleo e dólar mais baratos.",
+    "p": 30,
+    "pNote": "Probabilidade de TODAS as peças acontecerem juntas a 12 meses. As peças sozinhas estão quase todas entre 50% e 60%.",
+    "claims": [
+      {
+        "claim": "Estagflação ligeira é o caso base (60–65%)",
+        "data": "Inflação na zona euro 4%, BCE a subir, crescimento a abrandar. O modelo dá 60% ao cenário base.",
+        "verdict": "confirma",
+        "p": 60
+      },
+      {
+        "claim": "Risco de recessão a 12 meses acima de 30%",
+        "data": "Cenário adverso (25%) + parte do base com dois trimestres negativos (~6 p.p.) ≈ 31%.",
+        "verdict": "confirma",
+        "p": 31
+      },
+      {
+        "claim": "Cauda de Hormuz",
+        "data": "Conflito retomado em julho, minas e bloqueio, 151 incidentes registados pela IMO até 3 dez.",
+        "verdict": "confirma",
+        "p": 25
+      },
+      {
+        "claim": "'Drill baby drill' leva o petróleo para baixo",
+        "data": "Produção dos EUA em máximo (14,09 Mb/d) e excedente previsto no 1.º tri 2027; mas a reserva estratégica a reabastecer pode somar 10–20 $.",
+        "verdict": "parcial",
+        "p": 55
+      },
+      {
+        "claim": "Dólar mais fraco",
+        "data": "BCE a subir enquanto a Fed está parada favorece o euro; mas em choques de guerra o dólar costuma ganhar (o euro caiu na decisão de outubro).",
+        "verdict": "parcial",
+        "p": 50
+      },
+      {
+        "claim": "3,75% hoje pesa como ~20% em 1980",
+        "data": "Com o crédito às famílias muito maior em % do PIB, o peso dos juros na economia hoje (~2,2% do PIB) já é igual ou maior que em 1980 (~2,0%).",
+        "verdict": "confirma",
+        "p": 70
+      }
+    ],
+    "cycleRatesUp": {
+      "p": 65,
+      "note": "Tese do autor: juros a subir mais, como em 1980–82 (≥1 p.p. no próximo ano). Probabilidade usada para ponderar o fim de ciclo; revista semanalmente."
+    }
+  },
+  "triggers": [
+    {
+      "id": "brent100",
+      "label": "Brent acima de 100 $",
+      "metric": "brent",
+      "op": ">",
+      "value": 100,
+      "level": "alta",
+      "shift": {
+        "adverso": 10,
+        "base": -6,
+        "favoravel": -4
+      },
+      "action": "Antecipar compras de cobre, cabos e alumínio; orçamentos com validade de 15 dias e cláusula de revisão."
+    },
+    {
+      "id": "brent115",
+      "label": "Brent acima de 115 $ (choque)",
+      "metric": "brent",
+      "op": ">",
+      "value": 115,
+      "level": "alta",
+      "shift": {
+        "adverso": 12,
+        "base": -9,
+        "favoravel": -3
+      },
+      "action": "Modo choque: parar compras a crédito, guardar cash para ruínas com desconto daqui a 6–12 meses."
+    },
+    {
+      "id": "brent75",
+      "label": "Brent abaixo de 75 $",
+      "metric": "brent",
+      "op": "<",
+      "value": 75,
+      "level": "media",
+      "shift": {
+        "favoravel": 8,
+        "adverso": -6,
+        "base": -2
+      },
+      "action": "Janela para fixar energia/transportes; o crédito pode voltar em 6–9 meses — preparar produto para comprador a crédito."
+    },
+    {
+      "id": "eur36",
+      "label": "Euribor 12m acima de 3,6%",
+      "metric": "euribor",
+      "op": ">",
+      "value": 3.6,
+      "level": "alta",
+      "shift": {
+        "adverso": 6,
+        "base": -4,
+        "favoravel": -2
+      },
+      "action": "Fuga do crédito a acelerar: vender a cash/estrangeiros, baixar exposição a crédito variável."
+    },
+    {
+      "id": "eur29",
+      "label": "Euribor 12m abaixo de 2,9%",
+      "metric": "euribor",
+      "op": "<",
+      "value": 2.9,
+      "level": "media",
+      "shift": {
+        "favoravel": 5,
+        "adverso": -3,
+        "base": -2
+      },
+      "action": "Crédito a aliviar: melhor altura para vender a famílias com crédito."
+    },
+    {
+      "id": "cpi45",
+      "label": "Inflação em PT acima de 4,5%",
+      "metric": "ptCpi",
+      "op": ">",
+      "value": 4.5,
+      "level": "media",
+      "shift": {
+        "adverso": 4,
+        "base": -3,
+        "favoravel": -1
+      },
+      "action": "BCE com mais razões para subir: rever propostas em curso."
+    },
+    {
+      "id": "cobre25",
+      "label": "Cobre no produtor acima de +25% a/a",
+      "metric": "copper",
+      "op": ">",
+      "value": 25,
+      "level": "media",
+      "shift": {},
+      "action": "Instalações elétricas e AVAC: comprar material das obras dos próximos 3–6 meses já."
+    },
+    {
+      "id": "energia30",
+      "label": "Energia no produtor acima de +30% a/a",
+      "metric": "energy",
+      "op": ">",
+      "value": 30,
+      "level": "media",
+      "shift": {
+        "adverso": 3,
+        "base": -2,
+        "favoravel": -1
+      },
+      "action": "Tudo o que é cozido/fundido (tijolo, telha, cimento, cerâmica) vai subir a seguir: antecipar encomendas."
+    },
+    {
+      "id": "custo8",
+      "label": "Custo de construção em PT acima de +8% a/a",
+      "metric": "constCost",
+      "op": ">",
+      "value": 8,
+      "level": "media",
+      "shift": {},
+      "action": "Subir a tabela base dos orçamentos de obra pelo ajuste sugerido."
+    }
+  ],
+  "watch": [
+    {
+      "label": "Acordo EUA–Irão assinado e Hormuz desminado",
+      "status": "não",
+      "effect": "favorável +15 p.p."
+    },
+    {
+      "label": "Ataque a instalações do Golfo (Abqaiq, Ras Laffan)",
+      "status": "não",
+      "effect": "adverso +15 p.p."
+    },
+    {
+      "label": "BCE sobe 50 p.b. de uma vez",
+      "status": "não",
+      "effect": "adverso +5 p.p."
+    },
+    {
+      "label": "Nasdaq cai mais 20% (IA)",
+      "status": "não",
+      "effect": "adverso +4 p.p."
+    },
+    {
+      "label": "Cessar-fogo energético Rússia–Ucrânia",
+      "status": "não",
+      "effect": "favorável +3 p.p."
+    },
+    {
+      "label": "Tarifas EUA–UE acima de 25%",
+      "status": "não",
+      "effect": "base/adverso"
+    }
+  ],
+  "decisions": [
+    {
+      "area": "Compras de material",
+      "when": "já",
+      "text": "Antecipar cobre, cabos e caixilharia de alumínio das obras dos próximos 3–6 meses (no produtor: cobre +32%, alumínio +18%, cabos +12%)."
+    },
+    {
+      "area": "Compras de material",
+      "when": "sem pressa",
+      "text": "Madeira, tijolo, betão e tintas sobem 4–5% — comprar ao ritmo da obra."
+    },
+    {
+      "area": "Orçamentos",
+      "when": "já",
+      "text": "Validade de 30 dias (15 se o Brent passar 100 $) e cláusula de revisão para metais e energia acima de ±5%."
+    },
+    {
+      "area": "Orçamentos",
+      "when": "já",
+      "text": "Rever a tabela base pelo ajuste sugerido em baixo (ponderado pelos 3 cenários)."
+    },
+    {
+      "area": "Compra de imóveis",
+      "when": "6–12 meses",
+      "text": "Ruínas e prédios de vendedores com crédito: os descontos devem alargar se o BCE subir até 3%. Guardar cash para essa janela."
+    },
+    {
+      "area": "Venda de imóveis",
+      "when": "já",
+      "text": "Produto pronto: dar prioridade a comprador cash e estrangeiro (americanos, brasileiros, europeus do norte); comprador a crédito está a perder força."
+    },
+    {
+      "area": "Financiamento",
+      "when": "já",
+      "text": "Se precisares de crédito, taxa fixa ou mista: o mercado aponta Euribor mais alta até meados de 2027."
+    }
+  ],
+  "budget": {
+    "materialsShare": 45,
+    "labourShare": 55,
+    "labourYoy": 5.0,
+    "note": "Reabilitação típica: ~45% materiais, ~55% mão de obra e subempreitadas. Mão de obra a subir ~5% ao ano."
+  },
+  "buyers": [
+    {
+      "cc": "BR",
+      "name": "Brasil",
+      "effect": "positivo",
+      "text": "Exportador de petróleo e matérias-primas; procura em Portugal a crescer (+27,5%)."
+    },
+    {
+      "cc": "US",
+      "name": "EUA",
+      "effect": "misto",
+      "text": "Dólar forte em choques ajuda; correção da IA tira riqueza ao topo de gama."
+    },
+    {
+      "cc": "GB",
+      "name": "Reino Unido",
+      "effect": "negativo",
+      "text": "Importador de energia; juros altos no Reino Unido apertam quem compraria com crédito em casa."
+    },
+    {
+      "cc": "FR",
+      "name": "França",
+      "effect": "negativo",
+      "text": "Turbulência orçamental e política; reformados franceses compram mais com cash — menos sensíveis aos juros."
+    },
+    {
+      "cc": "DE",
+      "name": "Alemanha",
+      "effect": "negativo",
+      "text": "Indústria muito exposta à energia cara."
+    },
+    {
+      "cc": "AO",
+      "name": "Angola",
+      "effect": "positivo",
+      "text": "Petróleo caro dá mais divisas aos compradores angolanos."
+    },
+    {
+      "cc": "CN",
+      "name": "China",
+      "effect": "negativo",
+      "text": "Imobiliário chinês em correção e procura fraca."
+    }
+  ],
+  "calibration": {
+    "date": "2026-12-08",
+    "note": "Recalibrado com o teste histórico (5000 cortes, 17 países desde 1975): a 12 meses a tendência acerta 73% e os casos parecidos com hoje continuaram a subir em 76%; o risco aparece a 2–5 anos (quedas reais >10% a 5 anos em 36% dos casos parecidos). Subi as previsões de preços a 12 meses e mantive o risco a 24 meses."
+  }
+}

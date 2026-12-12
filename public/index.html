@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Near Radar</title>
+<meta name="theme-color" content="#0f1a24">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="login" class="login hidden">
+  <form id="loginForm" class="card">
+    <div class="brand big">Near<span>Radar</span></div>
+    <label>Email<input type="email" name="email" autocomplete="username" required></label>
+    <label>Palavra-passe<input type="password" name="password" autocomplete="current-password" required></label>
+    <button type="submit">Entrar</button>
+    <p class="err" id="loginErr"></p>
+  </form>
+</div>
+
+<div id="app" class="hidden">
+  <header>
+    <div class="brand">Near<span>Radar</span></div>
+    <nav id="tabs">
+      <button data-tab="inicio" class="on">Início</button>
+      <button data-tab="cenario">Cenário</button>
+      <button data-tab="mundo">Mundo</button>
+      <button data-tab="portugal">Portugal</button>
+      <button data-tab="ranking">Ranking</button>
+      <button data-tab="alertas">Alertas <span id="alertBadge" class="badge hidden"></span></button>
+      <button data-tab="reab">Reabilitação</button>
+      <button data-tab="def">Definições</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- MUNDO -->
+    <section id="inicio" class="tab on">
+      <div id="hero" class="hero"><div class="muted">A ler o mercado…</div></div>
+      <div id="regimeBody"></div>
+    </section>
+
+    <!-- MUNDO -->
+    <section id="cenario" class="tab">
+      <div id="cenBody"><div class="muted">A ler o mundo…</div></div>
+    </section>
+
+    <section id="mundo" class="tab">
+      <div class="kpis" id="worldKpis"></div>
+      <div class="grid2">
+        <div class="card"><div class="row between"><h3>Mapa dos 25 países</h3><select id="worldLayer"><option value="yoy">Variação anual do preço</option><option value="up">Probabilidade de subir (12m)</option><option value="score">Score (0–100)</option><option value="gdpNext">PIB real, próximo ano (FMI)</option></select></div><div id="worldMap" class="map"></div><div class="legend" id="worldLegend"></div></div>
+        <div class="card"><h3>Índice global vs. Portugal vs. zona euro <small>(BIS, nominal, 2010 = 100)</small></h3><canvas id="globalChart" height="260"></canvas></div>
+      </div>
+      <div class="card"><h3>Países <small>clica numa linha para ver a ficha</small></h3><div class="tablewrap"><table id="countryTable"></table></div></div>
+      <div class="card hidden" id="countryCard"></div>
+    </section>
+
+    <!-- PORTUGAL -->
+    <section id="portugal" class="tab">
+      <div id="ptAlert"></div>
+      <div class="kpis" id="ptKpis"></div>
+      <div id="ptMix"></div>
+      <div class="grid2 wide-left">
+        <div class="card">
+          <div class="row between">
+            <h3>Portugal por concelho</h3>
+            <select id="layer">
+              <option value="score">Score (0–100)</option>
+              <option value="funding">Cash / Misto / Crédito</option>
+              <option value="priceYoy">Variação do preço (12m)</option>
+              <option value="priceM2">Preço mediano €/m²</option>
+              <option value="foreignPremium">Prémio pago por estrangeiros</option>
+              <option value="salesYoy">Variação do nº de vendas</option>
+              <option value="mix">⚠️ Distorção de mercado</option>
+              <option value="discount">Desconto anúncio vs. escritura</option>
+            </select>
+          </div>
+          <div id="ptMap" class="map tall"></div>
+          <div class="legend" id="ptLegend"></div>
+        </div>
+        <div class="card" id="muniCard"><h3>Escolhe um concelho no mapa</h3><p class="muted">Vês o preço, as vendas, os estrangeiros, cash vs. crédito, o desconto anúncio/escritura e as probabilidades a 12 meses.</p><div id="contextNotes"></div></div>
+      </div>
+      <div class="card" id="whoBuys"></div>
+    </section>
+
+    <!-- RANKING -->
+    <section id="ranking" class="tab">
+      <div class="grid3" id="rankCols"></div>
+      <div class="card"><div class="row between"><h3>Todos os concelhos</h3><input id="search" placeholder="Procurar concelho…"></div><div class="tablewrap"><table id="muniTable"></table></div></div>
+    </section>
+
+    <!-- ALERTAS -->
+    <section id="alertas" class="tab">
+      <div class="card"><div class="row between wrap gap"><h3>Alertas da semana <small id="alertMeta"></small></h3><select id="alertFilter"><option value="">Todos</option><option value="concelho">Concelhos</option><option value="pais">Países</option><option value="macro">Juros e narrativa</option><option value="custos">Custos de obra</option><option value="cenario">Cenário global</option></select></div>
+      <p class="muted">Mudanças face ao retrato da semana anterior e situações a vigiar. Os concelhos que segues aparecem primeiro. Também seguem no email de segunda-feira.</p>
+      <div id="alertList"></div></div>
+    </section>
+
+    <!-- REABILITAÇÃO -->
+    <section id="reab" class="tab">
+      <div class="card">
+        <h3>Margem de reabilitação por concelho</h3>
+        <p class="muted" id="reabNote"></p>
+        <div class="row wrap gap" id="reabParams"></div>
+      </div>
+      <div class="grid2">
+        <div class="card"><h3>Top 15 margens</h3><canvas id="reabChart" height="320"></canvas></div>
+        <div class="card"><h3>Custos reais (app Faturas)</h3><div id="costsBox"></div></div>
+      </div>
+      <div class="card"><div class="tablewrap"><table id="reabTable"></table></div></div>
+    </section>
+
+    <!-- DEFINIÇÕES -->
+    <section id="def" class="tab">
+      <div class="grid2">
+        <div class="card"><h3>Classificação cash / crédito</h3><div id="defFunding"></div><h3>Pesos do score</h3><div id="defWeights"></div></div>
+        <div class="card"><h3>Custos de obra (€/m², sem IVA)</h3><p class="muted">Valores de referência até haver custos reais suficientes na app Faturas. Associa cada obra à área e ao tipo para a app calcular o custo real por m².</p><div id="defCosts"></div><div id="defObras"></div></div>
+      </div>
+      <div class="card"><h3>Concelhos que segues</h3><p class="muted">Aparecem primeiro nos alertas e no email semanal. Separa por vírgulas.</p><textarea id="watchlist" rows="3" style="width:100%"></textarea><button id="saveW">Guardar</button></div>
+      <div class="card"><h3>Fontes e estado</h3><div id="status"></div><div class="row gap"><button id="refreshBtn">Atualizar dados agora</button><button id="logoutBtn" class="ghost">Sair</button></div></div>
+    </section>
+  </main>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

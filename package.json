@@ -1,0 +1,9 @@
+{
+  "name": "imobiliario-radar",
+  "version": "1.0.0",
+  "description": "Radar imobiliário: preços e transações no mundo e em Portugal por concelho, cash vs. crédito, estrangeiros, score e margem de reabilitação",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.21.2" }
+}

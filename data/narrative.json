@@ -1,0 +1,26 @@
+{
+ "updated": "2026-12-08",
+ "about": "Inclinações de probabilidade (pontos percentuais na probabilidade de subida a 12 meses). Revisto todas as semanas pela tarefa agendada. Valores positivos favorecem subida. A tua tese passou para o separador Cenário (cenário próprio, com probabilidade comparada com os dados); o efeito macro entra pelo cenário global ponderado.",
+ "national": [
+  {
+   "title": "IMT fixo de 7,5% para compradores não residentes (DL 97/2026, em vigor desde maio de 2026)",
+   "tilt": -2,
+   "source": "https://www.deloitte.com/pt/pt/services/tax/blogs/tnf-06-2026.html"
+  },
+  {
+   "title": "IVA a 6% na construção e reabilitação (com tetos de preço): mais oferta a médio prazo, margem melhor para quem reabilita",
+   "tilt": -1,
+   "source": "https://www.ey.com/content/dam/ey-unified-site/ey-com/pt-pt/services/tax/documents/ey-tax-alert-construir-portugal-dl-final.pdf"
+  }
+ ],
+ "regions": {
+  "ALGARVE": -1,
+  "AREA METROPOLITANA DE LISBOA": -1
+ },
+ "countries": {
+  "PT": "Subida forte (+16,5% a/a no 2.º tri 2026), mas com o IMT de 7,5% para não residentes a travar parte da procura externa.",
+  "ES": "Segue Portugal (+12% a/a); regras mais apertadas para compradores de fora da UE em discussão.",
+  "CN": "Correção prolongada (-5,9% a/a).",
+  "US": "Estagnado em termos reais (-2,6% real); juro Fed ~3,9%. Dólar mais forte face ao euro aumenta o poder de compra dos americanos em Portugal."
+ }
+}

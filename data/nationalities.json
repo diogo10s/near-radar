@@ -1,0 +1,51 @@
+{
+  "updated": "2026-12-08",
+  "about": "Quem compra casa em Portugal, por nacionalidade e por região. O INE só publica nacionalidades a nível nacional (anual); as notas regionais vêm de relatórios de mediadoras e portais (amostras próprias, não o mercado todo). Revisto pela tarefa semanal quando há dados novos.",
+  "headline": "Em 2025 os estrangeiros compraram 41 086 casas (+6,6%), cerca de 1 em cada 4. Brasileiros, angolanos e franceses lideram em número; britânicos e americanos pagam mais do dobro do preço médio. Os não residentes caíram pelo 3.º ano (-14,1%) e compram sobretudo no Algarve (29,7%).",
+  "national": {
+    "year": 2025,
+    "foreignBuyers": 41086,
+    "foreignBuyersYoy": 6.6,
+    "foreignShareBdP": 28,
+    "nonResidentForeign": 6248,
+    "nonResidentForeignYoy": -14.1,
+    "nonResidentEU": 4416,
+    "nonResidentEUYoy": -9.6,
+    "nonResidentExtraEU": 4055,
+    "nonResidentExtraEUYoy": -17.1,
+    "byNationality": [
+      { "code": "BR", "name": "Brasil", "homes": 9808, "yoy": 27.5 },
+      { "code": "AO", "name": "Angola", "homes": 4145, "yoy": 2.2 },
+      { "code": "FR", "name": "França", "homes": 3765, "yoy": -6.2 },
+      { "code": "GB", "name": "Reino Unido", "avgPrice": 512585 },
+      { "code": "US", "name": "EUA", "avgPrice": 479403 },
+      { "code": "UA", "name": "Ucrânia", "note": "crescimento acima de 25%" },
+      { "code": "CV", "name": "Cabo Verde", "note": "crescimento acima de 25%" },
+      { "code": "VE", "name": "Venezuela", "note": "crescimento acima de 25%" }
+    ],
+    "nonResidentByRegion": [
+      { "region": "Algarve", "share": 29.7 },
+      { "region": "Norte", "share": 20.0 },
+      { "region": "Centro", "share": 14.9 },
+      { "region": "Grande Lisboa", "share": 12.5 }
+    ],
+    "sources": [
+      { "title": "INE via The Portugal News (mar. 2026)", "url": "https://www.theportugalnews.com/pt/noticias/2026-03-24/estrangeiros-compram-25-das-casas-em-portugal/995387" },
+      { "title": "INE via idealista (não residentes por região)", "url": "https://www.idealista.pt/news/node/74603" },
+      { "title": "Banco de Portugal, Relatório de Estabilidade Financeira (mai. 2026)", "url": "https://www.idealista.pt/news/node/75713" }
+    ]
+  },
+  "regions": [
+    { "match": ["LOULE", "ALBUFEIRA"], "region": "Algarve central (Quinta do Lago, Vale do Lobo, Vilamoura)", "foreignShare": 80, "origins": ["Reino Unido", "Irlanda", "Alemanha", "Bélgica", "Países Baixos"], "note": "Cerca de 80% de compradores internacionais na Quinta do Lago e em Vale do Lobo; em Vilamoura ~75%, com alemães, neerlandeses e belgas à frente.", "source": "Engel & Völkers, Market Report 2025–2026" },
+    { "match": ["TAVIRA", "OLHAO"], "region": "Sotavento", "origins": ["Europa do Norte"], "note": "Preços mais acessíveis; atrai compradores com horizonte longo.", "source": "Engel & Völkers, Market Report 2025–2026" },
+    { "match": ["FARO"], "region": "Faro", "origins": ["Reino Unido"], "note": "Reino Unido lidera a procura internacional de casas à venda (idealista/data, maio 2026).", "source": "idealista/data" },
+    { "match": ["CASCAIS"], "region": "Cascais", "foreignShare": 81.3, "origins": ["Brasil", "Rússia", "EUA"], "note": "Cerca de 81% de compradores internacionais.", "source": "Engel & Völkers, Market Report 2025–2026" },
+    { "match": ["LISBOA"], "region": "Lisboa", "foreignDemand": 10, "origins": ["EUA", "Espanha", "França"], "note": "Procura externa ~10–13% das pesquisas; EUA à frente.", "source": "idealista/data, 2026" },
+    { "match": ["PORTO"], "region": "Porto", "foreignShare": 27, "foreignDemand": 12, "origins": ["EUA", "França", "Espanha"], "note": "27% de compradores internacionais (E&V); americanos à frente.", "source": "Engel & Völkers; idealista/data" },
+    { "match": ["VILA NOVA DE GAIA"], "region": "Vila Nova de Gaia", "foreignShare": 33, "origins": ["EUA", "Reino Unido", "França"], "note": "Um terço das compras por estrangeiros.", "source": "Engel & Völkers, Market Report 2025–2026" },
+    { "match": ["VIANA DO CASTELO", "PONTE DE LIMA", "CAMINHA", "BRAGA", "BARCELOS", "ARCOS DE VALDEVEZ", "PONTE DA BARCA", "MELGACO", "MONCAO", "VALENCA", "PAREDES DE COURA", "VILA NOVA DE CERVEIRA", "ESPOSENDE"], "region": "Minho", "origins": ["Reino Unido"], "note": "Britânicos são o principal grupo de investidores estrangeiros, sobretudo em moradias. Do Brasil vem muita procura em Braga.", "source": "Engel & Völkers; idealista/data" },
+    { "match": ["FUNCHAL MADEIRA", "FUNCHAL"], "region": "Funchal", "foreignDemand": 22, "origins": ["Reino Unido"], "note": "Maior peso de procura externa entre as 20 maiores cidades (22%).", "source": "idealista/data, maio 2026" },
+    { "match": ["PONTA DELGADA ACORES", "PONTA DELGADA"], "region": "Ponta Delgada", "foreignDemand": 20, "origins": ["EUA"], "note": "Americanos ~35% da procura internacional.", "source": "idealista/data, 2026" },
+    { "match": ["VISEU", "LEIRIA", "BRAGA"], "region": "Viseu, Leiria, Braga", "origins": ["Brasil"], "note": "Procura vinda do Brasil chega a mais de 40% da procura externa.", "source": "idealista/data, maio 2026" }
+  ]
+}

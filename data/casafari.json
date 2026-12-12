@@ -1,0 +1,62 @@
+{
+ "week": "2026-W50",
+ "about": "Preço pedido médio (€/m²) em anúncios de venda, Casafari. askingPsqm = média dos últimos 4 trimestres de (apartamentos + moradias)/2, para alinhar com a janela de 12 meses do INE.",
+ "municipalities": {
+  "PORTIMAO": {
+   "askingPsqm": 3524,
+   "askingLastQ": 3615,
+   "apartmentLastQ": 3823,
+   "houseLastQ": 3407,
+   "askingYoy": 4.3,
+   "week": "2026-W50",
+   "quarters": [
+    "2025-Q4",
+    "2026-Q1",
+    "2026-Q2",
+    "2026-Q3"
+   ]
+  },
+  "LAGOS": {
+   "askingPsqm": 4316,
+   "askingLastQ": 4388,
+   "apartmentLastQ": 4217,
+   "houseLastQ": 4559,
+   "askingYoy": 3.5,
+   "week": "2026-W50",
+   "quarters": [
+    "2025-Q4",
+    "2026-Q1",
+    "2026-Q2",
+    "2026-Q3"
+   ]
+  },
+  "SILVES": {
+   "askingPsqm": 3299,
+   "askingLastQ": 3403,
+   "apartmentLastQ": 3738,
+   "houseLastQ": 3068,
+   "askingYoy": 8.3,
+   "week": "2026-W50",
+   "quarters": [
+    "2025-Q4",
+    "2026-Q1",
+    "2026-Q2",
+    "2026-Q3"
+   ]
+  },
+  "LAGOA": {
+   "askingPsqm": 4000,
+   "askingLastQ": 4081,
+   "apartmentLastQ": 3537,
+   "houseLastQ": 4624,
+   "askingYoy": 5.1,
+   "week": "2026-W50",
+   "quarters": [
+    "2025-Q4",
+    "2026-Q1",
+    "2026-Q2",
+    "2026-Q3"
+   ]
+  }
+ }
+}

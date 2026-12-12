@@ -1,0 +1,6 @@
+{
+  "week": null,
+  "about": "Score de buzz 0–100 por concelho (chave = nome em maiúsculas sem acentos) e por país (código ISO), a partir de YouTube, Reddit/fóruns, notícias e Google Trends. Atualizado pela tarefa agendada semanal.",
+  "municipalities": {},
+  "countries": {}
+}

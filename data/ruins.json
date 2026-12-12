@@ -1,0 +1,233 @@
+{
+ "about": "Ruínas (moradias, estado 'ruína') à venda até 150 mil €, Casafari: psqm = preço pedido médio €/m² no último trimestre com dados; n = anúncios disponíveis. Recolha rotativa (~10 concelhos/dia, limite do plano grátis).",
+ "maxTicket": 150000,
+ "municipalities": {
+  "PORTIMAO": {
+   "casafariId": 1879,
+   "psqm": 1639,
+   "psqmPrev": 1437,
+   "n": 4,
+   "at": "2026-12-08"
+  },
+  "LAGOS": {
+   "casafariId": 1611,
+   "psqm": 1240,
+   "psqmPrev": 1961,
+   "n": 6,
+   "at": "2026-12-08"
+  },
+  "SILVES": {
+   "casafariId": 1878,
+   "psqm": 1013,
+   "psqmPrev": 988,
+   "n": 58,
+   "at": "2026-12-08"
+  },
+  "LOULE": {
+   "casafariId": 2918,
+   "psqm": 911,
+   "psqmPrev": 944,
+   "n": 70,
+   "at": "2026-12-08"
+  },
+  "TAVIRA": {
+   "casafariId": 2920,
+   "psqm": 919,
+   "psqmPrev": 941,
+   "n": 45,
+   "at": "2026-12-08"
+  },
+  "LAGOA": {
+   "casafariId": 1880,
+   "psqm": 1624,
+   "psqmPrev": 1425,
+   "n": 8,
+   "at": "2026-12-08"
+  },
+  "ALBUFEIRA": {
+   "casafariId": 1602,
+   "psqm": 776,
+   "psqmPrev": 776,
+   "n": 3,
+   "at": "2026-12-08"
+  },
+  "FARO": {
+   "casafariId": 1876,
+   "psqm": 971,
+   "psqmPrev": 1235,
+   "n": 6,
+   "at": "2026-12-09"
+  },
+  "OLHAO": {
+   "casafariId": 2922,
+   "psqm": 1528,
+   "psqmPrev": 1743,
+   "n": 13,
+   "at": "2026-12-09"
+  },
+  "ALJEZUR": {
+   "casafariId": 1607,
+   "psqm": 1586,
+   "psqmPrev": 1676,
+   "n": 10,
+   "at": "2026-12-09"
+  },
+  "VILA DO BISPO": {
+   "casafariId": 1625,
+   "psqm": 1377,
+   "psqmPrev": 1377,
+   "n": 5,
+   "at": "2026-12-09"
+  },
+  "MONCHIQUE": {
+   "casafariId": 1877,
+   "psqm": 1206,
+   "psqmPrev": 1140,
+   "n": 26,
+   "at": "2026-12-09"
+  },
+  "CASTRO MARIM": {
+   "casafariId": 2949,
+   "psqm": 873,
+   "psqmPrev": 862,
+   "n": 33,
+   "at": "2026-12-09"
+  },
+  "VILA REAL DE SANTO ANTONIO": {
+   "casafariId": 3067,
+   "psqm": 945,
+   "psqmPrev": 945,
+   "n": 3,
+   "at": "2026-12-09"
+  },
+  "SAO BRAS DE ALPORTEL": {
+   "casafariId": 2921,
+   "psqm": 1056,
+   "psqmPrev": 1218,
+   "n": 6,
+   "at": "2026-12-09"
+  },
+  "LISBOA": {
+   "casafariId": 1600,
+   "psqm": 1250,
+   "psqmPrev": 1250,
+   "n": 1,
+   "at": "2026-12-10"
+  },
+  "CASCAIS": {
+   "casafariId": 2942,
+   "psqm": 1945,
+   "psqmPrev": 1490,
+   "n": 4,
+   "at": "2026-12-10"
+  },
+  "OEIRAS": {
+   "casafariId": 1861,
+   "psqm": 2333,
+   "psqmPrev": null,
+   "n": 2,
+   "at": "2026-12-10"
+  },
+  "SINTRA": {
+   "casafariId": 1670,
+   "psqm": 1092,
+   "psqmPrev": 739,
+   "n": 9,
+   "at": "2026-12-10"
+  },
+  "MAFRA": {
+   "casafariId": 1870,
+   "psqm": 978,
+   "psqmPrev": 965,
+   "n": 29,
+   "at": "2026-12-10"
+  },
+  "ALMADA": {
+   "casafariId": 1875,
+   "psqm": 208,
+   "psqmPrev": 1226,
+   "n": 1,
+   "at": "2026-12-10"
+  },
+  "SEIXAL": {
+   "casafariId": 3094,
+   "psqm": 1658,
+   "psqmPrev": 2035,
+   "n": 4,
+   "at": "2026-12-10"
+  },
+  "SESIMBRA": {
+   "casafariId": 1669,
+   "psqm": 692,
+   "psqmPrev": 994,
+   "n": 1,
+   "at": "2026-12-10"
+  },
+  "SETUBAL": {
+   "casafariId": 1873,
+   "psqm": 1594,
+   "psqmPrev": 1704,
+   "n": 2,
+   "at": "2026-12-11"
+  },
+  "LOURES": {
+   "casafariId": 2836,
+   "psqm": 1067,
+   "psqmPrev": 925,
+   "n": 8,
+   "at": "2026-12-11"
+  },
+  "PORTO": {
+   "casafariId": 2925,
+   "psqm": 1306,
+   "psqmPrev": 1215,
+   "n": 15,
+   "at": "2026-12-11"
+  },
+  "VILA NOVA DE GAIA": {
+   "casafariId": 3249,
+   "psqm": 1036,
+   "psqmPrev": 1071,
+   "n": 42,
+   "at": "2026-12-11"
+  },
+  "MATOSINHOS": {
+   "casafariId": 3054,
+   "psqm": 1398,
+   "psqmPrev": 1681,
+   "n": 10,
+   "at": "2026-12-11"
+  },
+  "CALDAS DA RAINHA": {
+   "casafariId": 3516,
+   "psqm": 596,
+   "psqmPrev": 702,
+   "n": 69,
+   "at": "2026-12-11"
+  },
+  "OBIDOS": {
+   "casafariId": 3076,
+   "psqm": 763,
+   "psqmPrev": 730,
+   "n": 40,
+   "at": "2026-12-11"
+  },
+  "PENICHE": {
+   "casafariId": 3482,
+   "psqm": 869,
+   "psqmPrev": 769,
+   "n": 10,
+   "at": "2026-12-11"
+  }
+ },
+ "queue": [
+  "LOURINHA",
+  "TORRES VEDRAS",
+  "ALCOBACA",
+  "NAZARE",
+  "GRANDOLA",
+  "SINES",
+  "ODEMIRA",
+  "ALCACER DO SAL"
+ ]
+}
