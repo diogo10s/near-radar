@@ -5,9 +5,8 @@ zonas de liquidez e de oportunidade (ruína → renovada), cenário macro e marg
 **Não leva chaves nem contas de ninguém.** Usa só dados públicos (INE, BIS, BCE, Eurostat), que a app vai buscar sozinha.
 
 ## Instalar (2 minutos)
-1. Descarrega e extrai esta pasta.
-2. Abre o **Claude Code** (ou o Claude com acesso a ficheiros) dentro da pasta e escreve:
-   > Instala e arranca esta app (vê o INSTALAR.md e o README.md) e diz-me o endereço para abrir.
+1. Abre o **Claude Code** e escreve:
+   > Clona https://github.com/diogo10s/near-radar, instala e arranca a app (vê o INSTALAR.md) e diz-me o endereço para abrir.
    
    Ou, à mão (precisa de Node 20+): `npm install && npm start` e abre http://localhost:3000
 3. Na primeira abertura demora 1–2 minutos a recolher os dados. O teste histórico e as 5.000 simulações correm em segundo plano.
